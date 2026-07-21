@@ -8,16 +8,13 @@
 - `problem1-reg_data.csv` — 1 000 000 регистраций, около 17 МБ;
 - `problem1-auth_data.csv` — 9 601 013 авторизаций, около 162 МБ.
 
-Ноутбук автоматически ищет их в следующем порядке:
+В текущей версии ноутбука указаны пути владельца проекта:
 
-1. `data/raw/` внутри проекта;
-2. папка `~/Downloads`;
-3. папка из переменной окружения `KARPOV_DATA_DIR`.
-
-Для воспроизведения положите оба файла в `data/raw/` или укажите каталог:
-
-```bash
-export KARPOV_DATA_DIR="/путь/к/папке/с/файлами"
+```python
+REG_PATH = Path('/Users/yaroslavzinchenko/Downloads/problem1-reg_data.csv')
+AUTH_PATH = Path('/Users/yaroslavzinchenko/Downloads/problem1-auth_data.csv')
 ```
+
+На другом компьютере нужно изменить только эти две строки.
 
 На GitHub сохранены все выполненные ячейки, таблицы и графики анализа полного датасета.
