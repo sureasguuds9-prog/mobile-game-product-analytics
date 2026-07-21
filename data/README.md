@@ -13,8 +13,9 @@
 ```python
 REG_PATH = Path('/Users/yaroslavzinchenko/Downloads/problem1-reg_data.csv')
 AUTH_PATH = Path('/Users/yaroslavzinchenko/Downloads/problem1-auth_data.csv')
+AB_PATH = Path('/Users/yaroslavzinchenko/Downloads/Проект_1_Задание_2.csv')
 ```
 
-На другом компьютере нужно изменить только эти две строки.
+На другом компьютере нужно изменить только эти три строки.
 
 На GitHub сохранены все выполненные ячейки, таблицы и графики анализа полного датасета.
