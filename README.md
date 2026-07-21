@@ -82,9 +82,9 @@ retention = calculate_retention(
 ### 2. A/B-тест
 
 - Sample Ratio Mismatch: `chi-square goodness-of-fit`;
-- ARPU и ARPPU: `Welch t-test` и 95%-й доверительный интервал разницы средних;
-- conversion to payer: `two-proportion z-test`;
-- форма распределений плательщиков: квантили, сегментный анализ и `Mann–Whitney U`.
+- ARPU и ARPPU: готовый `Welch t-test` из библиотеки `Pingouin`;
+- conversion to payer: `chi-square test` из `scipy.stats`;
+- форма распределений плательщиков: описательные статистики и визуальная проверка.
 
 ARPU выбрана primary metric, conversion и ARPPU — диагностические. Выбросы не удаляются
 post-hoc: их происхождение становится отдельной проверкой качества эксперимента.
@@ -117,4 +117,4 @@ python scripts/validate_project.py
 
 ## Стек
 
-`Python` · `Pandas` · `NumPy` · `SciPy` · `Matplotlib` · `Seaborn` · `Jupyter` · `Pytest`
+`Python` · `Pandas` · `Pingouin` · `SciPy` · `Matplotlib` · `Seaborn` · `Jupyter` · `Pytest`
