@@ -1,11 +1,11 @@
-# Mobile Game Product Analytics
+# Продуктовая аналитика мобильной игры
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-2.x-150458?logo=pandas&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-passed-2EA44F)
 ![Status](https://img.shields.io/badge/status-ready%20for%20review-2EA44F)
 
-Финальный проект курса **«Аналитик данных»**: когортный retention, разбор A/B-теста
+Финальный проект курса **«Аналитик данных»**: когортное удержание, разбор A/B-теста
 акционных предложений и дизайн метрик тематического события в мобильной игре.
 
 ## Главный вывод
@@ -18,16 +18,16 @@
 
 | Результат | Значение |
 |---|---:|
-| Retention D1 / D7 / D14 | 2,35% / 5,86% / 4,50% |
+| Удержание D1 / D7 / D14 | 2,35% / 5,86% / 4,50% |
 | ARPU A → B | 25,414 → 26,751 |
 | Conversion A → B | 0,954% → 0,891% |
 | ARPPU A → B | 2 663,998 → 3 003,658 |
 | Решение по B | не раскатывать без повторного теста |
 
-> Retention рассчитан для последних полностью наблюдаемых когорт 01–09.09.2020 на
-> горизонте D0–D14. Это классический day-N, а не rolling retention.
+> Удержание рассчитано для последних полностью наблюдаемых когорт 01–09.09.2020 на
+> горизонте D0–D14. Это классическое удержание day-N, а не rolling retention.
 
-![Когортный retention](figures/retention_heatmap.png)
+![Когортное удержание](figures/retention_heatmap.png)
 
 ![Ключевые метрики A/B-теста](figures/ab_key_metrics.png)
 
@@ -60,7 +60,7 @@ mobile-game-product-analytics/
 
 ## Методология
 
-### 1. Retention
+### 1. Удержание
 
 В основном ноутбуке расчёт показан последовательно через простые операции `Pandas`:
 преобразование дат, объединение таблиц, расчёт дня жизни, `pivot_table` и деление на
