@@ -8,6 +8,12 @@
 Финальный проект курса **«Аналитик данных»**: когортное удержание, разбор A/B-теста
 акционных предложений и дизайн метрик тематического события в мобильной игре.
 
+<a href="notebooks/final_project_variant_1.ipynb">
+  <img src="assets/project-preview.png" alt="Ключевые результаты проекта: retention и A/B-тест" width="100%">
+</a>
+
+**Быстрые ссылки:** [выполненный ноутбук](notebooks/final_project_variant_1.ipynb) · [отчёт для менеджера](reports/final_report.md) · [код retention](src/retention.py) · [тесты](tests/test_retention.py) · [учебный Merge Request](https://git.lab.karpov.courses/lab/final_project/-/merge_requests/4302)
+
 ## Главный вывод
 
 **Тестовый набор B пока нельзя считать лучшим.** ARPU вырос на 5,26%, но статистически
